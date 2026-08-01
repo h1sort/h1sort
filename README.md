@@ -4,7 +4,7 @@
 
 - **FRED**: a structured fraud-analysis agent
 - **Internal RAG chatbot**: for the branch network and contact center
-- **Teaching**: [Real-Time Data Processing](https://github.com/haro-ca/real-time-data-processing-class), a 12-lesson hands-on course (OLTP, CDC, Kafka, stream processing, real-time OLAP)
+- **Teaching**: [Real-Time Data Processing](https://github.com/h1sort/real-time-data-processing-class), a 12-lesson hands-on course (OLTP, CDC, Kafka, stream processing, real-time OLAP)
 
 More at **[h1sort.com](https://h1sort.com)**: [Talking](https://h1sort.com/talking/) · [Writing](https://h1sort.com/writing/) · [Teaching](https://h1sort.com/teaching/) · [CV](https://h1sort.com/cv/) · [Contact](https://h1sort.com/contact/)
 
